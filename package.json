@@ -1,0 +1,16 @@
+{
+  "name": "3d-website",
+  "version": "1.0.0",
+  "description": "threejs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "aniket",
+  "license": "ISC",
+  "dependencies": {
+    "gsap": "^3.12.5"
+  },
+  "devDependencies": {},
+  "keywords": []
+}
